@@ -1,0 +1,606 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="معين العباسي - مطور حلول الذكاء الاصطناعي ومهندس البرومبتات | AI Solutions Developer & Prompt Engineer">
+    <meta name="keywords" content="Moain Alabbasi, معين العباسي, Full-Stack Developer, AI Developer, Prompt Engineer">
+    <meta name="author" content="Moain Alabbasi">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Moain Alabbasi | AI Solutions Developer">
+    <meta property="og:description" content="مطور حلول الذكاء الاصطناعي ومهندس البرومبتات">
+    <meta property="og:type" content="website">
+    
+    <title>Moain Alabbasi | AI Solutions Developer & Prompt Engineer</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <img src="https://avatars.githubusercontent.com/u/MoainAlabbasi" alt="Moain Alabbasi" class="profile-image" onerror="this.src='https://ui-avatars.com/api/?name=Moain+Alabbasi&background=00d4ff&color=0a0e17&size=200&bold=true'">
+                <h1 class="profile-name">Moain Alabbasi</h1>
+                <p class="profile-title">AI Solutions Developer<br>& Prompt Engineer</p>
+            </div>
+            
+            <nav class="sidebar-nav">
+                <ul class="nav-list">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link active">
+                            <span class="nav-icon"><i class="fas fa-home"></i></span>
+                            <span>الرئيسية</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-user"></i></span>
+                            <span>نبذة عني</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#skills" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-code"></i></span>
+                            <span>المهارات</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-folder-open"></i></span>
+                            <span>المشاريع</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">
+                            <span class="nav-icon"><i class="fas fa-envelope"></i></span>
+                            <span>تواصل معي</span>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <div class="social-links">
+                    <a href="https://github.com/MoainAlabbasi" target="_blank" class="social-link" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com/in/moainalabbasi" target="_blank" class="social-link" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="mailto:Moain.learn@gmail.com" class="social-link" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </aside>
+        
+        <!-- Mobile Menu Toggle -->
+        <button class="mobile-menu-toggle" id="menuToggle">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Home Section -->
+            <section id="home" class="page-section">
+                <div class="hero-content">
+                    <p class="hero-greeting">// مرحباً، أنا</p>
+                    <h1 class="hero-name">معين <span class="highlight">العباسي</span></h1>
+                    <h2 class="hero-title">AI Solutions Developer & Prompt Engineer</h2>
+                    <p class="hero-description">
+                        مطور Full-Stack شغوف بالتقنية، متخصص في دمج حلول الذكاء الاصطناعي وهندسة البرومبتات.
+                        أحول المشكلات المعقدة إلى حلول برمجية أنيقة باستخدام أحدث التقنيات.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary">
+                            <i class="fas fa-folder-open"></i>
+                            عرض المشاريع
+                        </a>
+                        <a href="#contact" class="btn btn-outline">
+                            <i class="fas fa-paper-plane"></i>
+                            تواصل معي
+                        </a>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- About Section -->
+            <section id="about" class="page-section">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="icon"><i class="fas fa-user"></i></span>
+                        نبذة عني
+                    </h2>
+                    <p class="section-subtitle">تعرف علي أكثر</p>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>
+                            أنا معين العباسي، طالب في السنة الرابعة (الأخيرة) في تخصص تقنية المعلومات بجامعة العلوم والتكنولوجيا في اليمن.
+                            أمتلك خبرة عملية تتجاوز 5 سنوات في إدارة الأنظمة والحسابات وتطوير البرمجيات.
+                        </p>
+                        <p>
+                            أتميز بالتفكير التحليلي والقدرة على تحويل المشكلات المعقدة إلى حلول عملية.
+                            متخصص في توظيف الذكاء الاصطناعي باحترافية وتصميم البرومبتات لتسهيل الحلول وإنشاء أنظمة متكاملة.
+                        </p>
+                        <p>
+                            أعمل تحت الضغط بكفاءة عالية، وأتعلم بسرعة، ولدي شغف كبير بالتصميم الإبداعي وتجربة المستخدم.
+                        </p>
+                        
+                        <div class="about-info">
+                            <div class="info-item">
+                                <div class="info-label">الموقع</div>
+                                <div class="info-value">اليمن</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">التعليم</div>
+                                <div class="info-value">بكالوريوس IT</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">الجامعة</div>
+                                <div class="info-value">العلوم والتكنولوجيا</div>
+                            </div>
+                            <div class="info-item">
+                                <div class="info-label">التخرج</div>
+                                <div class="info-value">2025 - 2026</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">سنوات خبرة</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">31</div>
+                            <div class="stat-label">مستودع GitHub</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">10+</div>
+                            <div class="stat-label">لغة برمجة</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">6+</div>
+                            <div class="stat-label">مشاريع رئيسية</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Skills Section -->
+            <section id="skills" class="page-section">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="icon"><i class="fas fa-code"></i></span>
+                        المهارات التقنية
+                    </h2>
+                    <p class="section-subtitle">التقنيات والأدوات التي أتقنها</p>
+                </div>
+                
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">
+                            <i class="fas fa-laptop-code"></i>
+                            لغات البرمجة
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">TypeScript</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">C#</span>
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">Kotlin</span>
+                            <span class="skill-tag">Go</span>
+                            <span class="skill-tag">Dart</span>
+                            <span class="skill-tag">SQL</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">
+                            <i class="fas fa-palette"></i>
+                            الواجهة الأمامية
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">Next.js</span>
+                            <span class="skill-tag">Flutter</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">Bootstrap</span>
+                            <span class="skill-tag">Tailwind CSS</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">
+                            <i class="fas fa-server"></i>
+                            الواجهة الخلفية
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Django</span>
+                            <span class="skill-tag">Flask</span>
+                            <span class="skill-tag">FastAPI</span>
+                            <span class="skill-tag">ASP.NET</span>
+                            <span class="skill-tag">Laravel</span>
+                            <span class="skill-tag">Node.js</span>
+                            <span class="skill-tag">REST API</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">
+                            <i class="fas fa-database"></i>
+                            قواعد البيانات
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">Oracle</span>
+                            <span class="skill-tag">SQL Server</span>
+                            <span class="skill-tag">SQLite</span>
+                            <span class="skill-tag">Supabase</span>
+                            <span class="skill-tag">PL/SQL</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">
+                            <i class="fas fa-robot"></i>
+                            الذكاء الاصطناعي
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Prompt Engineering</span>
+                            <span class="skill-tag">Gemini AI</span>
+                            <span class="skill-tag">ChatGPT</span>
+                            <span class="skill-tag">Claude</span>
+                            <span class="skill-tag">TensorFlow</span>
+                            <span class="skill-tag">Pandas</span>
+                            <span class="skill-tag">NumPy</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">
+                            <i class="fas fa-cloud"></i>
+                            السحابة و DevOps
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Docker</span>
+                            <span class="skill-tag">Linux</span>
+                            <span class="skill-tag">Azure</span>
+                            <span class="skill-tag">GCP</span>
+                            <span class="skill-tag">Vercel</span>
+                            <span class="skill-tag">Netlify</span>
+                            <span class="skill-tag">Railway</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">
+                            <i class="fas fa-mobile-alt"></i>
+                            تطوير التطبيقات
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Flutter</span>
+                            <span class="skill-tag">Dart</span>
+                            <span class="skill-tag">Kotlin</span>
+                            <span class="skill-tag">Android Studio</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">
+                            <i class="fas fa-paint-brush"></i>
+                            التصميم
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">Adobe XD</span>
+                            <span class="skill-tag">Photoshop</span>
+                            <span class="skill-tag">Illustrator</span>
+                            <span class="skill-tag">Animate</span>
+                            <span class="skill-tag">InDesign</span>
+                            <span class="skill-tag">Canva</span>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3 class="skill-category-title">
+                            <i class="fas fa-tools"></i>
+                            أدوات التطوير
+                        </h3>
+                        <div class="skill-tags">
+                            <span class="skill-tag">VS Code</span>
+                            <span class="skill-tag">Visual Studio</span>
+                            <span class="skill-tag">PyCharm</span>
+                            <span class="skill-tag">IntelliJ IDEA</span>
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">GitHub</span>
+                            <span class="skill-tag">Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            
+            <!-- Projects Section -->
+            <section id="projects" class="page-section">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="icon"><i class="fas fa-folder-open"></i></span>
+                        المشاريع
+                    </h2>
+                    <p class="section-subtitle">أبرز المشاريع التي عملت عليها</p>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1: SACM -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">SACM-System</h3>
+                            <p class="project-description">
+                                نظام إدارة المحتوى الأكاديمي الذكي مع ميزات ذكاء اصطناعي تشمل التلخيص التلقائي وتوليد الأسئلة والمحادثة الذكية.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Django</span>
+                                <span class="tech-badge">Gemini AI</span>
+                                <span class="tech-badge">PostgreSQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/MoainAlabbasi/SACM-System" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2: Electronics Store -->
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #10b981, #059669);">
+                            <i class="fas fa-store"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">نظام إدارة محلات الإلكترونيات</h3>
+                            <p class="project-description">
+                                تطبيق متكامل يشمل برنامج سطح مكتب وواجهة ويب وواجهة برمجية لإدارة عمليات البيع بالتجزئة.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">C#</span>
+                                <span class="tech-badge">.NET</span>
+                                <span class="tech-badge">SQL Server</span>
+                                <span class="tech-badge">REST API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-link">
+                                    <i class="fas fa-info-circle"></i>
+                                    مشروع خاص
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3: Income Expense App -->
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #f59e0b, #d97706);">
+                            <i class="fas fa-wallet"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">تطبيق الدخل والمصروفات</h3>
+                            <p class="project-description">
+                                تطبيق Android لإدارة الشؤون المالية الشخصية بواجهة مستخدم سهلة وبديهية.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">Kotlin</span>
+                                <span class="tech-badge">Android</span>
+                                <span class="tech-badge">SQLite</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/MoainAlabbasi/income-expense-app" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 4: AI Question Extractor -->
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #8b5cf6, #7c3aed);">
+                            <i class="fas fa-question-circle"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">مستخرج الأسئلة بالذكاء الاصطناعي</h3>
+                            <p class="project-description">
+                                أداة ويب لاستخراج الأسئلة من المستندات باستخدام Gemini AI للأغراض التعليمية.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">TypeScript</span>
+                                <span class="tech-badge">Next.js</span>
+                                <span class="tech-badge">Gemini AI</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/MoainAlabbasi/file-question-extractor" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 5: Telegram Bot -->
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #0ea5e9, #0284c7);">
+                            <i class="fab fa-telegram-plane"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">بوت أرشفة تليجرام</h3>
+                            <p class="project-description">
+                                نظام MVP لأرشفة ملفات تليجرام يتضمن بوت Python وواجهة ويب للإدارة.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Telegram API</span>
+                                <span class="tech-badge">Flask</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/MoainAlabbasi/telegram-archive-bot" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 6: Blockchain -->
+                    <div class="project-card">
+                        <div class="project-image" style="background: linear-gradient(135deg, #ec4899, #db2777);">
+                            <i class="fas fa-cubes"></i>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">مشروع Blockchain للتخرج</h3>
+                            <p class="project-description">
+                                مشروع تخرج باستخدام تقنية Blockchain وإطار Hyperledger Fabric.
+                            </p>
+                            <div class="project-tech">
+                                <span class="tech-badge">Go</span>
+                                <span class="tech-badge">Hyperledger Fabric</span>
+                                <span class="tech-badge">Blockchain</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/MoainAlabbasi/fabric-graduation-project" target="_blank" class="project-link">
+                                    <i class="fab fa-github"></i>
+                                    GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- View More Button -->
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="https://github.com/MoainAlabbasi?tab=repositories" target="_blank" class="btn btn-outline">
+                        <i class="fab fa-github"></i>
+                        عرض جميع المشاريع على GitHub
+                    </a>
+                </div>
+            </section>
+            
+            <!-- Contact Section -->
+            <section id="contact" class="page-section">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <span class="icon"><i class="fas fa-envelope"></i></span>
+                        تواصل معي
+                    </h2>
+                    <p class="section-subtitle">دعنا نعمل معاً</p>
+                </div>
+                
+                <div class="contact-content">
+                    <div class="contact-info-list">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>البريد الإلكتروني</h4>
+                                <a href="mailto:Moain.learn@gmail.com">Moain.learn@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>الموقع</h4>
+                                <p>اليمن</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/MoainAlabbasi" target="_blank">github.com/MoainAlabbasi</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>LinkedIn</h4>
+                                <a href="https://linkedin.com/in/moainalabbasi" target="_blank">linkedin.com/in/moainalabbasi</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <form action="https://formspree.io/f/your-form-id" method="POST">
+                            <div class="form-group">
+                                <label class="form-label">الاسم</label>
+                                <input type="text" name="name" class="form-input" placeholder="أدخل اسمك" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">البريد الإلكتروني</label>
+                                <input type="email" name="email" class="form-input" placeholder="أدخل بريدك الإلكتروني" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">الرسالة</label>
+                                <textarea name="message" class="form-textarea" placeholder="اكتب رسالتك هنا..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">
+                                <i class="fas fa-paper-plane"></i>
+                                إرسال الرسالة
+                            </button>
+                        </form>
+                    </div>
+                </div>
+                
+                <!-- CV Download Section -->
+                <div class="cv-section">
+                    <h3>تحميل السيرة الذاتية</h3>
+                    <p>احصل على نسخة من سيرتي الذاتية بصيغة PDF</p>
+                    <div class="cv-buttons">
+                        <a href="cv/Moain_Alabbasi_CV_EN.pdf" download class="btn btn-primary">
+                            <i class="fas fa-download"></i>
+                            English CV
+                        </a>
+                        <a href="cv/Moain_Alabbasi_CV_AR.pdf" download class="btn btn-outline">
+                            <i class="fas fa-download"></i>
+                            السيرة الذاتية (عربي)
+                        </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+    
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+</html>
